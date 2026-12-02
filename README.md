@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂环球梯(HuanQiu)**
 >
-> [访问官网](https://eoht.net/serve/airport/huanqiu) · [查看套餐与优惠码](#huanqiu-vpn-plans) · [查看测速图](#huanqiu-speed-test) · [查看解锁图](#huanqiu-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/huanqiu" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](#huanqiu-vpn-plans) · [查看测速图](#huanqiu-speed-test) · [查看解锁图](#huanqiu-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：学生套餐 ¥96/年、60GB/月，仅年付；常规月付从 ¥22、120GB/月起。
 > - **使用方式**：VLESS 通用订阅；按量包购买后 365 天有效，不按月清零。
